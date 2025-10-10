@@ -1,18 +1,22 @@
-## Getting Started
+## Ejercicio 2
+Realiza un programa que pida una hora por teclado y que muestre luego buenos días, buenas tardes o buenas noches según la hora. Se utilizarán los tramos de 6 a 12, de 13 a 20 y de 21 a 5. <br> respectivamente. Sólo se tienen en cuenta las horas, los minutos no se deben introducir por teclado.
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+### Ejemplo 1:
+Por favor, introduzca una hora del día (0 - 23): 7
+Buenos días
 
-## Folder Structure
+### Ejemplo 2:
+Por favor, introduzca una hora del día (0 - 23): 18
+Buenas tardes
 
-The workspace contains two folders by default, where:
+### Ejemplo 3:
+Por favor, introduzca una hora del día (0 - 23): 21
+Buenas noches
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+### Ejemplo 4:
+Por favor, introduzca una hora del día (0 - 23): 4
+Buenas noches
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+### Ejemplo 5:
+Por favor, introduzca una hora del día (0 - 23): 40
+La hora introducida no es correcta.
